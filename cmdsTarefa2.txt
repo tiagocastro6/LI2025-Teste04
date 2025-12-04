@@ -1,0 +1,44 @@
+    1  pwd
+    2  ps
+    3  sudo systemctl status apache
+    4  [200~sudo apt update
+    5  sudo apt update
+    6  sudo apt install apache2 -y
+    7  sudo systemctl status apache2
+    8  sudo systemctl start apache2
+    9  [200~sudo systemctl status apache2
+   10  sudo systemctl status apache2
+   11  cd /var/www/html
+   12  git clone https://github.com/tiagocastro6/oMeuProjetoHtml.git
+   13  ls
+   14  sudo su 
+   15  pwd
+   16  git clone https://github.com/tiagocastro6/LI2025-Teste03.git
+   17  ls
+   18  cd LI2025-Teste03
+   19  pwd
+   20  mkdir A132496
+   21  cd A132496
+   22  echo "Teste de LI 2025/26" > README.md
+   23  cat README.MD
+   24  sudo apt update
+   25  cd ~/Desktop
+   26  Clear-History
+   27  cd ~/Desktop
+   28  git clone https://github.com/tiagocastro6/LI2025-Teste03.git
+   29  cd LI2025-Teste03
+   30  git add index.html
+   31  git commit -m "3ª Tarefa concluída"
+   32  git push origin main
+   33  pwd
+   34  [200~git clone https://github.com/tiagocastro6/LI2025-Teste03.git
+   35  git clone https://github.com/tiagocastro6/LI2025-Teste04.git
+   36  cd "C:\Users\Utilizador\Downloads\LI2025-Teste04"
+   37  cd LI2025-Teste04
+   38  echo //ficheiro de script > js/script.js
+   39  mkdir -p js css
+   40  echo "//ficheiro de script" > js/script.js
+   41  echo "/* ficheiro de styles */" > css/styles.css
+   42  pwd
+   43  ls -la
+   44  history > cmdsTarefa2.txt
