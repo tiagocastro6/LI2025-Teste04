@@ -13,21 +13,27 @@
 
   <main class="container d-flex justify-content-center align-items-start" style="min-height:60vh;">
     <div class="col-md-3">
-      <form>
+      <form id="contactForm" novalidate>
 
         <div class="mb-3">
           <label for="email" class="form-label">Email</label>
-          <input type="email" class="form-control" id="email" name="email">
+          <input type="email" class="form-control" id="email" name="email" required>
+          <div class="valid-feedback">Email válido!</div>
+          <div class="invalid-feedback">Por favor, forneça um endereço de email válido.</div>
         </div>
 
         <div class="mb-3">
           <label for="subject" class="form-label">Assunto</label>
-          <input type="text" class="form-control" id="subject" name="subject">
+          <input type="text" class="form-control" id="subject" name="subject" required>
+          <div class="valid-feedback">perfeito!</div>
+          <div class="invalid-feedback">O campo assunto é obrigatório.</div>
         </div>
 
         <div class="mb-3">
           <label for="message" class="form-label">Mensagem</label>
-          <textarea class="form-control" id="message" name="message" rows="4"></textarea>
+          <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+          <div class="valid-feedback">Mensagem válida!</div>
+          <div class="invalid-feedback">Por favor, escreva uma mensagem.</div>
         </div>
 
         <div class="d-flex gap-2">
